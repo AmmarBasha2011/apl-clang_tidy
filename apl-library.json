@@ -1,0 +1,20 @@
+{
+  "name": "clang_tidy",
+  "package": "clang-tidy",
+  "version": "1.0.0",
+  "title": "مكتبة clang_tidy — مكتبة clang_tidy للغة APL للغة APL",
+  "description": "مكتبة clang_tidy للغة APL. كلمات عربية للغة APL تلف حزمة clang_tidy.",
+  "entry": "clang_tidy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clang-tidy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clang_tidy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clang_tidy"
+}
